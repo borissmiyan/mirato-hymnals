@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-23T12:30:00Z",
+  "audioPacks": [
+    {
+      "hymnalId": "hymns-of-hope-ru",
+      "name": "Гимны Надежды (1–385)",
+      "language": "ru",
+      "version": 1,
+      "trackCount": 385,
+      "sizeBytes": 528536651,
+      "sha256": "a23abdf58a3cf6215a047cf4860726b226ffa96ef9129ee3f7b59d2540f81715",
+      "downloadUrl": "https://github.com/borissmiyan/mirato-hymnals/releases/download/hymns-of-hope-ru-v1/hymns-of-hope-ru-audio.mrta"
+    }
+  ]
+}
