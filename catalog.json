@@ -1,16 +1,174 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T12:30:00Z",
-  "audioPacks": [
+  "updatedAt": "2026-11-27T10:53:24.912Z",
+  "bibles": [
     {
-      "hymnalId": "hymns-of-hope-ru",
-      "name": "Гимны Надежды (1–385)",
+      "id": "rstm-ru",
+      "name": "Синодальный перевод (РСТ)",
+      "shortName": "RST",
       "language": "ru",
-      "version": 1,
-      "trackCount": 385,
-      "sizeBytes": 528536651,
-      "sha256": "a23abdf58a3cf6215a047cf4860726b226ffa96ef9129ee3f7b59d2540f81715",
-      "downloadUrl": "https://github.com/borissmiyan/mirato-hymnals/releases/download/hymns-of-hope-ru-v1/hymns-of-hope-ru-audio.mrta"
+      "description": "Классический Синодальный перевод с выделением слов Иисуса",
+      "isDefault": true,
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rstm-ru.mrta",
+      "sizeBytes": 2190702,
+      "sha256": "2c65143ba1f3709056e3a907b8dae804cddae2949f7e71be80c0b81ee2357173"
+    },
+    {
+      "id": "rsti-ru",
+      "name": "Уточнённый синодальный перевод",
+      "shortName": "RSTI",
+      "language": "ru",
+      "description": "Уточнённая редакция Синодального перевода (2012)",
+      "isDefault": false,
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rsti-ru.mrta",
+      "sizeBytes": 2190441,
+      "sha256": "ca5b99a48a0ed1dc642b0a8641c24ff1b71d9270626c87458849d4fe39c61912"
+    },
+    {
+      "id": "kjv-en",
+      "name": "King James Version (KJV)",
+      "shortName": "KJV",
+      "language": "en",
+      "description": "Classic 1769 King James Version (Public Domain)",
+      "isDefault": true,
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/kjv-en.mrta",
+      "sizeBytes": 2851439,
+      "sha256": "314b421ea910e3aa4117c29840cd8a6c5204180a43da8c7d19f6fe0653d85930"
+    },
+    {
+      "id": "asv-en",
+      "name": "American Standard Version (ASV 1901)",
+      "shortName": "ASV",
+      "language": "en",
+      "description": "Literal 1901 American Standard Version (Public Domain)",
+      "isDefault": false,
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/asv-en.mrta",
+      "sizeBytes": 2588197,
+      "sha256": "f2dda125aa08da3845fa9565aed5dbf1c1764a3870e572063bd048e0cfe7603c"
+    }
+  ],
+  "hymnals": [
+    {
+      "id": "blizhe-byt-k-tebe-ru",
+      "name": "Ближе быть к Тебе",
+      "language": "ru",
+      "publisher": "Молодёжное служение АСД",
+      "year": 2015,
+      "description": "Молодёжный сборник христианских песен «Ближе быть к Тебе» (379 песен).",
+      "hymnCount": 378,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/blizhe-byt-k-tebe-ru-lyrics.mrta",
+        "sizeBytes": 1411577,
+        "sha256": "e92a16c239eb2ef38bee0c4986c3b520676ecc5225348b4bcc0ae96939c69fdf"
+      }
+    },
+    {
+      "id": "hymns-of-hope-ru",
+      "name": "Гимны Надежды",
+      "language": "ru",
+      "publisher": "Источник Жизни",
+      "year": 2000,
+      "description": "Полный сборник «Гимны Надежды» (1–385).",
+      "hymnCount": 385,
+      "manifestVersion": 3,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/hymns-of-hope-ru-lyrics.mrta",
+        "sizeBytes": 1454366,
+        "sha256": "2ab692e21412ce809cbfa920688b035439bb8cacd6fcfa519c3c3aded9aea859"
+      }
+    },
+    {
+      "id": "istochnik-hvaly-ru",
+      "name": "Источник хвалы",
+      "language": "ru",
+      "publisher": "ЕАД АСД",
+      "year": 2020,
+      "description": "Сборник духовных гимнов «Источник хвалы» (1–258).",
+      "hymnCount": 256,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/istochnik-hvaly-ru-lyrics.mrta",
+        "sizeBytes": 1082702,
+        "sha256": "bbda36705e53118dc77af9067c5ce9e4827f2954823a37741f7e9c6f44597962"
+      }
+    },
+    {
+      "id": "pesn-vozrozhdeniya-3300-ru",
+      "name": "Песнь возрождения",
+      "language": "ru",
+      "publisher": "МСЦ ЕХБ",
+      "description": "Полный сборник «Песнь возрождения» (1–3300).",
+      "hymnCount": 3300,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/pesn-vozrozhdeniya-3300-ru-lyrics.mrta",
+        "sizeBytes": 13976288,
+        "sha256": "e61ddc53cfdd1cfd03d0c68d728fc07c81061311b69537e6244506d92932c88d"
+      }
+    },
+    {
+      "id": "poyuschie-serdechki-ru",
+      "name": "Поющие сердечки",
+      "language": "ru",
+      "publisher": "Церковь АСД",
+      "year": 2000,
+      "description": "Детский христианский сборник песен «Поющие сердечки» (1–95).",
+      "hymnCount": 95,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/poyuschie-serdechki-ru-lyrics.mrta",
+        "sizeBytes": 267953,
+        "sha256": "a0e2d7cd90329ae10e4416d278a465d155c9a6dd95fb4c4fc621324913287c26"
+      }
+    },
+    {
+      "id": "psalmy-siona-ru",
+      "name": "Псалмы Сиона",
+      "language": "ru",
+      "publisher": "Церковь АСД",
+      "year": 1990,
+      "description": "Классический сборник духовных песнопений «Псалмы Сиона» (1–525).",
+      "hymnCount": 525,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/psalmy-siona-ru-lyrics.mrta",
+        "sizeBytes": 2182990,
+        "sha256": "d91efd23e5177fc272e6b7b4bdf887666ed565b5537f67fc76a0982f068228be"
+      }
+    },
+    {
+      "id": "rodnik-hvaly-ru",
+      "name": "Родник хвалы и вдохновения",
+      "language": "ru",
+      "publisher": "Церковь АСД",
+      "year": 2001,
+      "description": "Сборник духовных песен «Родник хвалы и вдохновения» (1–354).",
+      "hymnCount": 354,
+      "manifestVersion": 1,
+      "lyricsPack": {
+        "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rodnik-hvaly-ru-lyrics.mrta",
+        "sizeBytes": 1602016,
+        "sha256": "a8909d5d1b347ce73af4e7762878f3dcc622b3db2e5fad0ed98446cd59189461"
+      }
+    }
+  ],
+  "starterPacks": [
+    {
+      "id": "mirato-offline-ru",
+      "language": "ru",
+      "name": "Mirato Офлайн-архив (RU: Библии + 7 сборников)",
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/mirato-offline-ru.mrta",
+      "sizeBytes": 26749141,
+      "sha256": "71688040e990f07f21fadb526b019a84363975ca3667f64e10ef822f442ad8ae"
+    },
+    {
+      "id": "mirato-offline-en",
+      "language": "en",
+      "name": "Mirato Offline Archive (EN: KJV + ASV)",
+      "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/mirato-offline-en.mrta",
+      "sizeBytes": 5439193,
+      "sha256": "5ff89e2dfcc3e15be1356c7db8199f4065433fb24adb68af56b0cc60748d1da5"
     }
   ]
 }
