@@ -1,17 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T10:53:24.912Z",
+  "updatedAt": "2026-11-28T15:17:02.534Z",
   "bibles": [
     {
       "id": "rstm-ru",
-      "name": "Синодальный перевод (РСТ)",
+      "name": "Синодальный перевод",
       "shortName": "RST",
       "language": "ru",
       "description": "Классический Синодальный перевод с выделением слов Иисуса",
       "isDefault": true,
       "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rstm-ru.mrta",
       "sizeBytes": 2190702,
-      "sha256": "2c65143ba1f3709056e3a907b8dae804cddae2949f7e71be80c0b81ee2357173"
+      "sha256": "2c65143ba1f3709056e3a907b8dae804cddae2949f7e71be80c0b81ee2357173",
+      "sampleVerse": {
+        "ref": "Исаия 53:5",
+        "text": "Но Он изъязвлен был за грехи наши и мучим за беззакония наши; наказание мира нашего было на Нём, и ранами Его мы исцелились."
+      }
     },
     {
       "id": "rsti-ru",
@@ -22,29 +26,41 @@
       "isDefault": false,
       "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rsti-ru.mrta",
       "sizeBytes": 2190441,
-      "sha256": "ca5b99a48a0ed1dc642b0a8641c24ff1b71d9270626c87458849d4fe39c61912"
+      "sha256": "ca5b99a48a0ed1dc642b0a8641c24ff1b71d9270626c87458849d4fe39c61912",
+      "sampleVerse": {
+        "ref": "Исаия 53:5",
+        "text": "Но Он был изранен за преступления наши и сокрушён за беззакония наши; наказание, принёсшее нам мир, было на Нём, и ранами Его мы исцелились."
+      }
     },
     {
       "id": "kjv-en",
-      "name": "King James Version (KJV)",
+      "name": "King James Version",
       "shortName": "KJV",
       "language": "en",
       "description": "Classic 1769 King James Version (Public Domain)",
       "isDefault": true,
       "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/kjv-en.mrta",
       "sizeBytes": 2851439,
-      "sha256": "314b421ea910e3aa4117c29840cd8a6c5204180a43da8c7d19f6fe0653d85930"
+      "sha256": "314b421ea910e3aa4117c29840cd8a6c5204180a43da8c7d19f6fe0653d85930",
+      "sampleVerse": {
+        "ref": "Isaiah 53:5",
+        "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
+      }
     },
     {
       "id": "asv-en",
-      "name": "American Standard Version (ASV 1901)",
+      "name": "American Standard Version",
       "shortName": "ASV",
       "language": "en",
       "description": "Literal 1901 American Standard Version (Public Domain)",
       "isDefault": false,
       "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/asv-en.mrta",
       "sizeBytes": 2588197,
-      "sha256": "f2dda125aa08da3845fa9565aed5dbf1c1764a3870e572063bd048e0cfe7603c"
+      "sha256": "f2dda125aa08da3845fa9565aed5dbf1c1764a3870e572063bd048e0cfe7603c",
+      "sampleVerse": {
+        "ref": "Isaiah 53:5",
+        "text": "But he was wounded for our transgressions, he was bruised for our iniquities; the chastisement of our peace was upon him; and with his stripes we are healed."
+      }
     }
   ],
   "hymnals": [
@@ -61,7 +77,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/blizhe-byt-k-tebe-ru-lyrics.mrta",
         "sizeBytes": 1411577,
         "sha256": "e92a16c239eb2ef38bee0c4986c3b520676ecc5225348b4bcc0ae96939c69fdf"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/blizhe-byt-k-tebe-ru.json"
     },
     {
       "id": "hymns-of-hope-ru",
@@ -76,7 +93,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/hymns-of-hope-ru-lyrics.mrta",
         "sizeBytes": 1454366,
         "sha256": "2ab692e21412ce809cbfa920688b035439bb8cacd6fcfa519c3c3aded9aea859"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/hymns-of-hope-ru.json"
     },
     {
       "id": "istochnik-hvaly-ru",
@@ -91,7 +109,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/istochnik-hvaly-ru-lyrics.mrta",
         "sizeBytes": 1082702,
         "sha256": "bbda36705e53118dc77af9067c5ce9e4827f2954823a37741f7e9c6f44597962"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/istochnik-hvaly-ru.json"
     },
     {
       "id": "pesn-vozrozhdeniya-3300-ru",
@@ -105,7 +124,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/pesn-vozrozhdeniya-3300-ru-lyrics.mrta",
         "sizeBytes": 13976288,
         "sha256": "e61ddc53cfdd1cfd03d0c68d728fc07c81061311b69537e6244506d92932c88d"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/pesn-vozrozhdeniya-3300-ru.json"
     },
     {
       "id": "poyuschie-serdechki-ru",
@@ -120,7 +140,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/poyuschie-serdechki-ru-lyrics.mrta",
         "sizeBytes": 267953,
         "sha256": "a0e2d7cd90329ae10e4416d278a465d155c9a6dd95fb4c4fc621324913287c26"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/poyuschie-serdechki-ru.json"
     },
     {
       "id": "psalmy-siona-ru",
@@ -135,7 +156,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/psalmy-siona-ru-lyrics.mrta",
         "sizeBytes": 2182990,
         "sha256": "d91efd23e5177fc272e6b7b4bdf887666ed565b5537f67fc76a0982f068228be"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/psalmy-siona-ru.json"
     },
     {
       "id": "rodnik-hvaly-ru",
@@ -150,7 +172,8 @@
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rodnik-hvaly-ru-lyrics.mrta",
         "sizeBytes": 1602016,
         "sha256": "a8909d5d1b347ce73af4e7762878f3dcc622b3db2e5fad0ed98446cd59189461"
-      }
+      },
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/rodnik-hvaly-ru.json"
     }
   ],
   "starterPacks": [
