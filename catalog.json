@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T15:17:02.534Z",
+  "updatedAt": "2026-11-29T03:51:52.468Z",
   "bibles": [
     {
       "id": "rstm-ru",
@@ -78,7 +78,23 @@
         "sizeBytes": 1411577,
         "sha256": "e92a16c239eb2ef38bee0c4986c3b520676ecc5225348b4bcc0ae96939c69fdf"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/blizhe-byt-k-tebe-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/blizhe-byt-k-tebe-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/blizhe-byt-k-tebe-ru-minus.mrta",
+          "sizeBytes": 5219544,
+          "sha256": "c5acc1f7af571a03a029a7ed4494c2b701e9a17a34fac0992f4bc00e2fb4a80a",
+          "version": 1,
+          "trackCount": 3
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/blizhe-byt-k-tebe-ru-plus.mrta",
+          "sizeBytes": 1001450037,
+          "sha256": "38524fe5f4ddabb10db035bf958d4049ff03fc69461fc72d537eb8196a8ef57b",
+          "version": 2,
+          "trackCount": 337
+        }
+      }
     },
     {
       "id": "hymns-of-hope-ru",
@@ -94,7 +110,23 @@
         "sizeBytes": 1454366,
         "sha256": "2ab692e21412ce809cbfa920688b035439bb8cacd6fcfa519c3c3aded9aea859"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/hymns-of-hope-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/hymns-of-hope-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/hymns-of-hope-ru-v1/hymns-of-hope-ru-audio.mrta",
+          "sizeBytes": 528536651,
+          "sha256": "a23abdf58a3cf6215a047cf4860726b226ffa96ef9129ee3f7b59d2540f81715",
+          "version": 1,
+          "trackCount": 385
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/hymns-of-hope-ru-plus.mrta",
+          "sizeBytes": 617080989,
+          "sha256": "8b781ba34e5a80a6950d17323c9e2281438c181df5426306b95e40a2f520acb4",
+          "version": 1,
+          "trackCount": 248
+        }
+      }
     },
     {
       "id": "istochnik-hvaly-ru",
@@ -110,7 +142,23 @@
         "sizeBytes": 1082702,
         "sha256": "bbda36705e53118dc77af9067c5ce9e4827f2954823a37741f7e9c6f44597962"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/istochnik-hvaly-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/istochnik-hvaly-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/istochnik-hvaly-ru-minus.mrta",
+          "sizeBytes": 101292285,
+          "sha256": "4fd1c2f8b9f2de0c8e9e6638f3df46bd4bf367ac13544b2762c11a764676b7e0",
+          "version": 1,
+          "trackCount": 58
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/istochnik-hvaly-ru-plus.mrta",
+          "sizeBytes": 181741862,
+          "sha256": "98d381c1c40a5ada98a976877fd3f8fa219822737385233affb8ae03756c545a",
+          "version": 2,
+          "trackCount": 61
+        }
+      }
     },
     {
       "id": "pesn-vozrozhdeniya-3300-ru",
@@ -125,7 +173,40 @@
         "sizeBytes": 13976288,
         "sha256": "e61ddc53cfdd1cfd03d0c68d728fc07c81061311b69537e6244506d92932c88d"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/pesn-vozrozhdeniya-3300-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/pesn-vozrozhdeniya-3300-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/pesn-vozrozhdeniya-3300-ru-minus.mrta",
+          "sizeBytes": 69419339,
+          "sha256": "87ba3e51ae6513312dbdd183b7cc1b8c723304b4fae1d7bb65aac41e45eb323c",
+          "version": 1,
+          "trackCount": 42
+        },
+        "plus": {
+          "url": "",
+          "sizeBytes": 4570336081,
+          "sha256": "",
+          "version": 1,
+          "trackCount": 2126,
+          "parts": [
+            {
+              "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/pesn-vozrozhdeniya-3300-ru-plus-part1.mrta",
+              "sizeBytes": 1878539947,
+              "sha256": "604c98e32782234a9db7ba7686afe454dbeb59a3e0eccfb8470e7af924e4efbd"
+            },
+            {
+              "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/pesn-vozrozhdeniya-3300-ru-plus-part2.mrta",
+              "sizeBytes": 1876736920,
+              "sha256": "f4c2ef09cefd08e7e3dc2cdafb0e0e717598d7fb37f3c380f388d91e26fbb279"
+            },
+            {
+              "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/pesn-vozrozhdeniya-3300-ru-plus-part3.mrta",
+              "sizeBytes": 815059214,
+              "sha256": "77f8a5c03a429aebb51b76240ef7131689e7fb214c66c8893ae5311e54929d44"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "poyuschie-serdechki-ru",
@@ -141,7 +222,23 @@
         "sizeBytes": 267953,
         "sha256": "a0e2d7cd90329ae10e4416d278a465d155c9a6dd95fb4c4fc621324913287c26"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/poyuschie-serdechki-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/poyuschie-serdechki-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/poyuschie-serdechki-ru-minus.mrta",
+          "sizeBytes": 4934708,
+          "sha256": "0ddadd4fb8e4d44fb15c88e1f68504ef5ee0c65ad4512681f8fadf689c1cf4e6",
+          "version": 1,
+          "trackCount": 5
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/poyuschie-serdechki-ru-plus.mrta",
+          "sizeBytes": 88594779,
+          "sha256": "a66695953350e6e83f925fada7599ee235cffefff7775852c6b65d45b02e5ae9",
+          "version": 1,
+          "trackCount": 43
+        }
+      }
     },
     {
       "id": "psalmy-siona-ru",
@@ -157,7 +254,23 @@
         "sizeBytes": 2182990,
         "sha256": "d91efd23e5177fc272e6b7b4bdf887666ed565b5537f67fc76a0982f068228be"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/psalmy-siona-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/psalmy-siona-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/psalmy-siona-ru-minus.mrta",
+          "sizeBytes": 197841294,
+          "sha256": "ddfe755dd692d14e33851f3143bc81607a11e17b56fd7150cf0a6ed8601b0788",
+          "version": 1,
+          "trackCount": 140
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/psalmy-siona-ru-plus.mrta",
+          "sizeBytes": 262633193,
+          "sha256": "449a8939d8c512a5a5226cb7846ecc9b6b779529fb6eafc76585ee158ad8428f",
+          "version": 2,
+          "trackCount": 95
+        }
+      }
     },
     {
       "id": "rodnik-hvaly-ru",
@@ -173,7 +286,23 @@
         "sizeBytes": 1602016,
         "sha256": "a8909d5d1b347ce73af4e7762878f3dcc622b3db2e5fad0ed98446cd59189461"
       },
-      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/rodnik-hvaly-ru.json"
+      "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/rodnik-hvaly-ru.json",
+      "audioPacks": {
+        "minus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/rodnik-hvaly-ru-minus.mrta",
+          "sizeBytes": 72025612,
+          "sha256": "bd3bd2ced1d9f82a98f2c4e132b49330c34be8beb75ca3fb121c58de56c34f7f",
+          "version": 1,
+          "trackCount": 38
+        },
+        "plus": {
+          "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/ru-audio-packs-v1/rodnik-hvaly-ru-plus.mrta",
+          "sizeBytes": 51966284,
+          "sha256": "e62ad142b3450673ae5bf7ff94f5dd2c3e49339c684aaef3555596081e8dd29c",
+          "version": 2,
+          "trackCount": 17
+        }
+      }
     }
   ],
   "starterPacks": [
