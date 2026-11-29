@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:51:52.468Z",
+  "updatedAt": "2026-11-29T04:06:12.994210Z",
   "bibles": [
     {
       "id": "rstm-ru",
@@ -72,11 +72,11 @@
       "year": 2015,
       "description": "Молодёжный сборник христианских песен «Ближе быть к Тебе» (379 песен).",
       "hymnCount": 378,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/blizhe-byt-k-tebe-ru-lyrics.mrta",
-        "sizeBytes": 1411577,
-        "sha256": "e92a16c239eb2ef38bee0c4986c3b520676ecc5225348b4bcc0ae96939c69fdf"
+        "sizeBytes": 1338136,
+        "sha256": "0967ac6c40205eac0e9e6ec0c1bd1bbf55c3627456f0af0594e32e8320fd18de"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/blizhe-byt-k-tebe-ru.json",
       "audioPacks": {
@@ -136,11 +136,11 @@
       "year": 2020,
       "description": "Сборник духовных гимнов «Источник хвалы» (1–258).",
       "hymnCount": 256,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/istochnik-hvaly-ru-lyrics.mrta",
-        "sizeBytes": 1082702,
-        "sha256": "bbda36705e53118dc77af9067c5ce9e4827f2954823a37741f7e9c6f44597962"
+        "sizeBytes": 1032532,
+        "sha256": "c5bea84a8cd3f58d244bbc3325e631d835a30cb42cee38785c7cfe8dc1ac043f"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/istochnik-hvaly-ru.json",
       "audioPacks": {
@@ -216,11 +216,11 @@
       "year": 2000,
       "description": "Детский христианский сборник песен «Поющие сердечки» (1–95).",
       "hymnCount": 95,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/poyuschie-serdechki-ru-lyrics.mrta",
-        "sizeBytes": 267953,
-        "sha256": "a0e2d7cd90329ae10e4416d278a465d155c9a6dd95fb4c4fc621324913287c26"
+        "sizeBytes": 255983,
+        "sha256": "c1104330ee8c878a5fa656d3da38e3ab346073c47467a91c10ea28f03ae6c7d2"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/poyuschie-serdechki-ru.json",
       "audioPacks": {
@@ -248,11 +248,11 @@
       "year": 1990,
       "description": "Классический сборник духовных песнопений «Псалмы Сиона» (1–525).",
       "hymnCount": 525,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/psalmy-siona-ru-lyrics.mrta",
-        "sizeBytes": 2182990,
-        "sha256": "d91efd23e5177fc272e6b7b4bdf887666ed565b5537f67fc76a0982f068228be"
+        "sizeBytes": 2146284,
+        "sha256": "fd2a55e0bebfc763df30963779b7e77a284f28cfcc2c055399b12019fe7dbb4a"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/psalmy-siona-ru.json",
       "audioPacks": {
@@ -280,11 +280,11 @@
       "year": 2001,
       "description": "Сборник духовных песен «Родник хвалы и вдохновения» (1–354).",
       "hymnCount": 354,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/rodnik-hvaly-ru-lyrics.mrta",
-        "sizeBytes": 1602016,
-        "sha256": "a8909d5d1b347ce73af4e7762878f3dcc622b3db2e5fad0ed98446cd59189461"
+        "sizeBytes": 1597845,
+        "sha256": "a2151c0e6d5df7c6c261ae2c6a9798bcef293f5e5cf8a7c5017615722637a4e2"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/rodnik-hvaly-ru.json",
       "audioPacks": {
