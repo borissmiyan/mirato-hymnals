@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T04:06:12.994210Z",
+  "updatedAt": "2026-11-29T04:11:14.071822Z",
   "bibles": [
     {
       "id": "rstm-ru",
@@ -104,11 +104,11 @@
       "year": 2000,
       "description": "Полный сборник «Гимны Надежды» (1–385).",
       "hymnCount": 385,
-      "manifestVersion": 3,
+      "manifestVersion": 4,
       "lyricsPack": {
         "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/hymns-of-hope-ru-lyrics.mrta",
-        "sizeBytes": 1454366,
-        "sha256": "2ab692e21412ce809cbfa920688b035439bb8cacd6fcfa519c3c3aded9aea859"
+        "sizeBytes": 1270881,
+        "sha256": "eab8d371426877f50d25da15be74d51267ee9cc37c28613fff5fd3707f9284f8"
       },
       "previewUrl": "https://raw.githubusercontent.com/borissmiyan/mirato-hymnals/main/previews/hymns-of-hope-ru.json",
       "audioPacks": {
