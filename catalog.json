@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T04:11:14.071822Z",
+  "updatedAt": "2026-11-29T05:23:21.521708Z",
   "bibles": [
     {
       "id": "rstm-ru",
@@ -311,8 +311,8 @@
       "language": "ru",
       "name": "Mirato Офлайн-архив (RU: Библии + 7 сборников)",
       "url": "https://github.com/borissmiyan/mirato-hymnals/releases/download/content-catalog-v1/mirato-offline-ru.mrta",
-      "sizeBytes": 26749141,
-      "sha256": "71688040e990f07f21fadb526b019a84363975ca3667f64e10ef822f442ad8ae"
+      "sizeBytes": 26389155,
+      "sha256": "3a8ae5b44c5354842fc51172b7e452ad8865beb2828671e1e4f1fb41a2832cf6"
     },
     {
       "id": "mirato-offline-en",
